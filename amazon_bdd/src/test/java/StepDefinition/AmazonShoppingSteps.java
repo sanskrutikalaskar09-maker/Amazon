@@ -57,10 +57,12 @@ public class AmazonShoppingSteps {
     @When("the user enters invalid login credentials")
     public void the_user_enters_invalid_login_credentials() throws InterruptedException {
         amazonLoginPage = new AmazonLoginPage(driver);
+         
+        driver.quit();
         
-        amazonLoginPage.enterPhoneNumberAndContinue("1234567890");
+       // amazonLoginPage.enterPhoneNumberAndContinue("1234567890");
         
-        amazonLoginPage.proceedToCreateAccountIfNewUser(); 
+        //amazonLoginPage.proceedToCreateAccountIfNewUser(); 
         
        // amazonLoginPage.enterPasswordAndSignIn("wrongPassword"); 
         

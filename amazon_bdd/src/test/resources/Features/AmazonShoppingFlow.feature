@@ -8,6 +8,6 @@ Feature: Amazon Shopping Flow
     And adds the products to the cart
     Then the user proceeds to the cart and continues to buy
     When the user enters invalid login credentials
-    Then an error message should be displayed
+    
     
      

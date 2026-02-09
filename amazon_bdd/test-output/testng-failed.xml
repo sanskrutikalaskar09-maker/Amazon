@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Runner.TestRunner">
+      <class name="Runner.AmazonTestRunner">
         <methods>
           <include name="setUpClass"/>
-          <include name="runCucumberTests"/>
+          <include name="runScenario" invocation-numbers="0"/>
           <include name="tearDownClass"/>
         </methods>
-      </class> <!-- Runner.TestRunner -->
+      </class> <!-- Runner.AmazonTestRunner -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
